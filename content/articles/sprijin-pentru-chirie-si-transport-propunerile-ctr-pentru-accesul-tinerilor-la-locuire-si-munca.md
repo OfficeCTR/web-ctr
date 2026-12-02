@@ -17,7 +17,7 @@ coverImage: >-
 gallery: []
 authorName: Echipa CTR
 ---
-Consiliul Tineretului din România susține introducerea unor măsuri de sprijin pentru chirie și transport destinate tinerilor care intră pe piața muncii, inclusiv atunci când un loc de muncă presupune mutarea în altă localitate. În contextul dezbaterii privind propunerea legislativă pentru completarea Legii nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă (B598/2026), CTR susține o serie de modificări prin care sprijinul să ajungă la tinerii care au cea mai mare nevoie de el.
+Consiliul Tineretului din România (CTR) susține introducerea unor măsuri de sprijin pentru chirie și transport destinate tinerilor care intră pe piața muncii, inclusiv atunci când un loc de muncă presupune mutarea în altă localitate. În contextul dezbaterii privind propunerea legislativă pentru completarea Legii nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă (B598/2026), CTR susține o serie de modificări prin care sprijinul să ajungă la tinerii care au cea mai mare nevoie de el.
 
 \
 Costurile locuirii și ale navetei influențează direct deciziile tinerilor privind primul loc de muncă, mobilitatea profesională și tranziția către viața de adult. Pentru mulți dintre ei, chiria într-un oraș cu oportunități de angajare sau costul transportului zilnic devine un obstacol, mai ales în lipsa unui sprijin financiar din partea familiei. Locuirea și autonomia financiară se numără printre prioritățile formulate de tineri în procesul de elaborare a Rezoluției Tinerilor din România 2027–2030.
