@@ -1,7 +1,7 @@
 ---
 title: >-
-  **Sprijin pentru chirie și transport: propunerile CTR pentru accesul tinerilor
-  la locuire și muncă**
+  Sprijin pentru chirie și transport: propunerile CTR pentru accesul tinerilor
+  la locuire și muncă
 publishedAt: 2026-12-02
 category: Poziții CTR
 excerpt: >
